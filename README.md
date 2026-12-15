@@ -24,8 +24,8 @@ Which urban neighborhoods possess the optimal combination of high median income 
 Python (pandas, matplotlib, seaborn)
 
 ## Files
-- `[group_project_notebook].py`: full analysis and visualizations
-- `[boston_DAmodified].csv`: dataset
-
+## Files
+- [group_project_notebook.py](group_project_notebook.py): full analysis code
+- [boston_DAmodified.csv](boston_DAmodified.csv): raw dataset
 ## Author
 Group Project by Richele Allen, Tryston Anderson, Tracy Nguyen and Elshaday Teferi | [LinkedIn](https://www.linkedin.com/in/elshaday-teferi)
